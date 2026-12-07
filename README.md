@@ -145,5 +145,3 @@ Configuration is processed locally. The software has no account, telemetry or au
 ## Terms and Feedback
 
 Read the included [Simplified Chinese terms](EULA-zh-CN.txt) or [English terms](EULA-en.txt) before use. These terms are not legal advice and do not remove consumer rights that local law makes non-waivable. Report issues through [GitHub Issues](https://github.com/sha6cheng6shen6/HOI4-Sandbox-Controller/issues). Do not upload logs containing private paths or save contents.
-# HOI4-Sandbox-Controller
-A highly customizable sandbox modification tool for Hearts of Iron IV. Configure national bonuses, penalties, and global game rules with flexible numerical controls. Designed for sandbox gameplay, alternate history experiments, and multiplayer fun.
