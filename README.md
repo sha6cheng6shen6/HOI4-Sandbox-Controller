@@ -15,8 +15,9 @@
 1. 运行 `PlayerBoost-Setup.exe`，选择简体中文或 English，阅读对应的 `EULA-zh-CN.txt` 或 `EULA-en.txt` 并主动勾选同意。
 2. 选择一个只包含英文和数字的安装路径。默认路径位于当前 Windows 用户的本地应用数据目录。
 3. 默认关闭的 **“添加并启用到启动器当前活动播放集”** 是可选功能。不勾选时，安装器只注册模组，不修改播放集；之后可自行在 Paradox 启动器启用。勾选时，安装器会先备份 `launcher-v2.sqlite`，再把模组加入并启用在当前活动播放集。
-4. 如启用播放集集成，请先退出游戏及 Paradox/Langou 启动器，并确保已创建活动播放集。数据库备份会保存在原数据库旁边。安装器不会主动关闭其他玩家强化模组；启用前请检查播放集，避免多个强化版本叠加。
-5. 安装完成后，从桌面快捷方式打开配置工作台。选择强化对象、调整参数并点“保存并生成模组”。如果安装时没有选择自动启用，请在启动器中启用生成的模组。
+4. 如果使用 Paradox 启动器，通常保留安装器默认的“启动器用户数据目录”和“模组目录”即可。如果使用懒狗等便携式/自定义启动器，请在安装器中将用户数据目录选到该启动器的钢四配置目录（其中应有 `launcher-v2.sqlite`），并将模组目录选到该启动器实际扫描的模组库。懒狗通常可以选择 `...langou123hoi4` 作为用户数据目录，并选择其 `data\mod-download-locations.json` 中配置的自定义模组库。
+5. 如启用播放集集成，请先退出游戏及启动器，并确保已创建活动播放集。数据库备份会保存在原数据库旁边。如果数据库不可写，安装器仍会完成模组安装，并提示你手动启用。安装器不会主动关闭其他玩家强化模组；启用前请检查播放集，避免多个强化版本叠加。
+6. 安装完成后，从桌面快捷方式打开配置工作台。选择强化对象、调整参数并点“保存并生成模组”。如果安装时没有选择自动启用，请在启动器中启用生成的模组。
 
 升级时选择原安装目录，安装器会尝试沿用已有的 `last.xml` 配置。请先关闭游戏和配置工作台。重新生成配置后，重启游戏加载更改。
 
@@ -90,8 +91,9 @@ This repository currently distributes the compiled application and release docum
 1. Run `PlayerBoost-Setup.exe`, choose Simplified Chinese or English, read the corresponding end-user terms and actively check the acceptance box.
 2. Choose an installation path containing only ASCII letters and numbers. The default is under the current Windows user's local application data folder.
 3. **Add and enable in the launcher's active playset** is optional and unchecked by default. When left unchecked, setup registers the mod but does not change a playset; enable the mod manually in the launcher. When checked, setup first backs up `launcher-v2.sqlite`, then adds and enables the mod in the currently active playset.
-4. For playset integration, close the game and Paradox/Langou launcher and make sure an active playset exists. The database backup is stored beside the original database. Setup does not automatically disable other Player Boost mods; review the playset to avoid stacking multiple versions.
-5. Open the desktop shortcut, choose a target mode, edit values and select **Save & Generate Mod**. If automatic playset integration was not selected, enable the generated mod in the launcher.
+4. For the Paradox launcher, the default “Launcher data folder” and “Launcher mod folder” are normally correct. For Langou or another portable/custom launcher, set the data folder to its HOI4 profile (the folder containing `launcher-v2.sqlite`) and the mod folder to the library that launcher actually scans. For Langou, this is usually the custom mod library configured in `data/mod-download-locations.json`.
+5. For playset integration, close the game and launcher and make sure an active playset exists. The database backup is stored beside the original database. If the database is unavailable or not writable, setup still installs the mod and tells you to enable it manually. Setup does not automatically disable other Player Boost mods; review the playset to avoid stacking multiple versions.
+6. Open the desktop shortcut, choose a target mode, edit values and select **Save & Generate Mod**. If automatic playset integration was not selected, enable the generated mod in the launcher.
 
 For an upgrade, select the existing installation folder. Setup attempts to preserve the existing `last.xml` configuration. Close the game and workbench first. Restart the game after generating changes.
 
