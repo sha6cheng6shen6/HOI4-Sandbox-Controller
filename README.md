@@ -60,7 +60,7 @@
 
 ## 兼容性
 
-模组声明支持《钢铁雄心 IV》`1.20.*`。其他游戏版本或大型改版不保证兼容。煤炭等扩展资源、装备可靠性分类、核袭击脚本以及模组自定义规则都依赖游戏/模组定义。更新游戏或更改模组组合后，请检查错误日志并先用备份存档验证。
+本工具兼容《钢铁雄心 IV》**1.20.* 及以下版本**（注：煤炭、特殊项目、热核产线等较新版本引入的特性需视当前运行的游戏版本而定），以及绝大多数常见常规 Mod；**完美兼容《56之路》（The Road to 56）**。对于大幅重做底层机制的大型 Mod（如《烈焰升腾 / The Fire Rises》《千禧黎明 / Millennium Dawn》等），不保证所有参数均有效。煤炭等扩展资源、装备可靠性分类、核袭击脚本以及模组自定义规则均依赖当前游戏/模组定义；更新游戏或更改模组组合后，请检查错误日志并先用备份存档验证。
 
 ## 文件与隐私
 
@@ -136,7 +136,7 @@ Capital infrastructure, breakthrough points and state core decisions are accesse
 
 ## Compatibility
 
-The mod declares support for *Hearts of Iron IV* `1.20.*`. Other game versions and major overhauls are not guaranteed to work. Extended resources such as coal, equipment-reliability categories, nuclear raid scripts and custom rules depend on definitions in the active game/mod. After changing game or mod versions, check error logs and test with a backed-up save.
+The tool is compatible with *Hearts of Iron IV* **1.20.* and earlier versions** (note: features introduced in newer patches such as coal, special projects, and thermonuclear lines depend on the running game version), as well as almost all standard mods, with **full compatibility for The Road to 56**. Major total-conversion overhauls that heavily rework core mechanics (such as *The Fire Rises* or *Millennium Dawn*) are not guaranteed to have every parameter take effect. Extended resources such as coal, equipment-reliability categories, nuclear raid scripts, and custom rules depend on definitions in the active game/mod; after changing game or mod versions, check error logs and test with a backed-up save.
 
 ## Files and Privacy
 
