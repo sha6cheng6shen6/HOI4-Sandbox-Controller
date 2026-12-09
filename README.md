@@ -56,7 +56,7 @@
 - **导入方案**：在导入窗口拖入 XML，或点击选择文件。导入只载入参数，不会自动生成或启用模组。
 - **导出方案**：保存 XML，便于备份或分享。
 - **另存为新版本**：创建独立的单套参数模组，不覆盖已有版本。此入口不合并多国独立配置。
-- **联机分享**：配置者生成模组后，将同一份生成模组分享给其他玩家。所有玩家应使用一致的游戏版本、模组文件和加载顺序；仅发送 XML 方案还不够，接收者需要生成对应模组。
+- **联机说明**：所有联机玩家均需拥有并启用本 Mod，且游戏版本、加载顺序与**修改数值必须完全一致**；**强烈建议**由一人（房主）修改并生成 Mod 后，直接将生成的 Mod 文件夹（如 `PBU_Custom` 及 `PBU_Custom.mod`）打包发送给其余联机玩家放入各自 `mod` 目录开启，以减少手动填写失误和联机不同步（仅发送 XML 方案还不够，接收者需要生成对应模组）。
 
 ## 兼容性
 
@@ -75,6 +75,10 @@
 **找不到自动加入播放集选项或注入失败？** 选项默认关闭。若主动启用，请关闭游戏和启动器，并确认本机 Paradox 启动器数据库存在且已有活动播放集。失败时查看错误提示；安装器在写入过程失败会尝试从旁边的备份恢复数据库。
 
 **分享给朋友后数值不同？** 分享生成的模组目录或压缩包，并核对游戏版本、加载顺序与其他强化模组；只分享 XML 不会自动把模组装入启动器。
+
+## 开发时间线与测试状态
+
+首发原型始于约 6 个月前（2026 年 6 月），经历多轮迭代（2026 年 9–11 月逐步扩展多国与功能），于 **2026 年 12 月 9 日** 发布 `v1.2.3` 全面改版；经过**大量个人单机实验和少量联机实验**，目前运行较为稳定。
 
 ## 条款与反馈
 
@@ -132,7 +136,7 @@ Capital infrastructure, breakthrough points and state core decisions are accesse
 - **Import**: drop an XML file into the import window or browse for it. Import loads values only; it does not generate or enable a mod.
 - **Export**: save an XML scheme for backup or sharing.
 - **Save as a new version**: create a separate single-profile mod without replacing existing versions. This option does not merge country-specific profiles.
-- **Multiplayer sharing**: one player generates the mod and shares the same generated mod folder or archive with the others. Everyone should use the same game version, mod files and load order. An XML scheme alone does not install the mod; recipients must generate it.
+- **Multiplayer**: Every player in a multiplayer session must have this mod installed and enabled with the exact same configured values, game version, and load order. **Recommended**: have one player (the host) configure and generate the mod, then zip and send the generated mod files (e.g., `PBU_Custom` and `PBU_Custom.mod`) directly to the remaining players to place in their `mod` folder and enable—reducing manual entry mistakes and desyncs (an XML scheme alone does not install the mod; recipients would otherwise need to generate it).
 
 ## Compatibility
 
@@ -151,6 +155,10 @@ Configuration is processed locally. The software has no account, telemetry or au
 **Playset integration is missing or fails.** The option is off by default. To use it, close the game and launcher and make sure the launcher database and an active playset exist. Follow the error message; if a database write fails, setup attempts to restore its adjacent backup.
 
 **A shared setup behaves differently on another PC.** Share the generated mod folder/archive and verify game version, load order and other active Player Boost versions. Sharing XML alone does not install a mod in the launcher.
+
+## Timeline & Testing
+
+The initial prototype began about 6 months ago (June 2026), went through multiple iterations (progressively expanding multi-country support and features between September and November 2026), and received a full overhaul in `v1.2.3` on **December 9, 2026**. Backed by **extensive solo playtesting and limited multiplayer testing**, it is currently relatively stable.
 
 ## Terms and Feedback
 
