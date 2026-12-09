@@ -4,6 +4,14 @@
 
 > 本项目与 Paradox Interactive、Valve 或《钢铁雄心 IV》官方开发团队无隶属、赞助或认可关系。安装包不包含游戏文件。
 
+## 界面预览 / UI Preview
+
+**简体中文（钢四沙盒台 v1.2.3）**
+![钢四沙盒台 v1.2.3 中文界面预览](https://github.com/user-attachments/assets/44cb9d2b-a9a5-44dd-bb10-a01e04f8d2ed)
+
+**English (HOI4 Sandbox v1.2.3)**
+![HOI4 Sandbox v1.2.3 English UI Preview](https://github.com/user-attachments/assets/9925f59a-f418-4fc3-b747-c5d1c8af7532)
+
 ## 下载
 
 前往本仓库的 [Releases](https://github.com/sha6cheng6shen6/HOI4-Sandbox-Controller/releases) 页面，下载最新版本的 `PlayerBoost-Setup.exe`；也可以下载完整归档包。发布包包含中英文指南、最终用户条款和第三方声明。
